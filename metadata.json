@@ -1,0 +1,6 @@
+{
+  "name": "AI Image to Video Pro",
+  "description": "Professional AI-powered static image to cinematic video studio with scenario scripting, multi-scene merging, and flexible backend providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
